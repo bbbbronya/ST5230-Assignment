@@ -1,0 +1,15 @@
+Qualitative behavior: generated text samples
+Prompt: this movie
+
+[n-gram(3)]
+this movie is a very good . the film is a very good . the film is a very good . the film is a very good . the film is a very good . the film is a very good . the film is a very good . the film is a very good . the film is a very good
+
+[RNN]
+this movie is a disaster . i know i could have read the book . you can't even know why this guy gets it off to his <unk> and then again . it wasn't just not enough to the great caruso ! it has all of the most unique aspects of the film . there are some scenes that makes it <unk>
+
+[LSTM]
+this movie is really a terrible movie . it is definitely not a great movie about how to make it , it's just that i thought i had some <unk> that i can actually expect to find a sequel to watch this movie , i was watching it . i'm sure that it was filmed in a long shot and so i
+
+[Transformer]
+this movie was a waste of time after the day i thought i had seen it . i would say that i was so disappointed . it's a real joke . i was expecting to be the worst movie i have ever seen . it was just a disappointment because i found no real movie to be very funny . i saw
+
